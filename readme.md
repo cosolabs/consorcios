@@ -1,4 +1,45 @@
 ------------------------------------------------------------
+      QUÉ MEDIMOS Y CONTROLAMOS – SISTEMA SiC
+------------------------------------------------------------
+
+1. AGUA Y TANQUES
+   - Nivel de agua en tanques (principal y sistema)
+   - Alertas de nivel bajo / alto
+   - Corte automático de agua ante fugas
+   - Control remoto de apertura/cierre de agua
+   - Detección de fugas e inundaciones
+
+2. BOMBAS, MOTORES Y EXTRACTORES
+   - Temperatura de motores (bombas, extractores)
+   - Vibraciones en equipos rotativos
+   - Consumo eléctrico en tiempo real (kWh, W, V, A)
+   - Control remoto ON/OFF de cada motor
+
+3. ILUMINACIÓN Y AHORRO ENERGÉTICO
+   - Encendido/apagado automático de luces
+   - Control remoto de iluminación
+   - Detección de presencia (movimiento)
+
+4. SEGURIDAD Y VIGILANCIA
+   - Apertura de puertas y ventanas
+   - Videovigilancia con captura de eventos
+   - Monitoreo remoto en tiempo real
+
+5. AMBIENTE Y PREVENCIÓN (opcional)
+   - Temperatura y humedad en sala de máquinas
+
+6. INFORMES Y DASHBOARDS
+   - Histórico de todos los datos
+   - Dashboard en Grafana
+   - Alertas por WhatsApp / Telegram con fotos
+
+------------------------------------------------------------
+TODO AUTOMÁTICO, CON ALERTAS AL CELULAR
+Y SIN DEPENDER DE INTERNET
+------------------------------------------------------------
+
+
+------------------------------------------------------------
            CUADRO DE COSTOS ESTIMADOS - SISTEMA SiC
 ------------------------------------------------------------
 
